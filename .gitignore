@@ -1,0 +1,72 @@
+# ---- Build output ----------------------------------------------------------
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+build/
+bld/
+[Ll]og/
+[Ll]ogs/
+
+# ---- Visual Studio / Rider -------------------------------------------------
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# ---- MSIX / packaging artifacts --------------------------------------------
+AppPackages/
+BundleArtifacts/
+*.msix
+*.msixbundle
+*.msixupload
+*.appx
+*.appxbundle
+*.appxupload
+*.cer
+*.pfx
+_pkginfo.txt
+GeneratedArtifacts/
+ModelManifest.xml
+
+# ---- Test output -----------------------------------------------------------
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+
+# ---- NuGet -----------------------------------------------------------------
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+
+# ---- OS / editor cruft -----------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# ---- Local-only client configs (real customer data — never publish) --------
+# Ship ONLY the anonymized demo clients. Every other client JSON is ignored by
+# default, so real-customer configs on the architect's machine never reach
+# GitHub (Rule 2). To add a new shareable demo client, allow-list it below.
+src/SurfaceTokenomics.Core/Data/clients/*.json
+!src/SurfaceTokenomics.Core/Data/clients/_template.json
+!src/SurfaceTokenomics.Core/Data/clients/zava.json
+!src/SurfaceTokenomics.Core/Data/clients/contoso.json
+!src/SurfaceTokenomics.Core/Data/clients/fabrikam.json
+!src/SurfaceTokenomics.Core/Data/clients/zava_university.json
+
+# ---- Scratch / capture artifacts -------------------------------------------
+_*.png
+_diag.txt
+
+# ---- Published/redistributable binaries (rebuilt via dotnet publish) --------
+dist/

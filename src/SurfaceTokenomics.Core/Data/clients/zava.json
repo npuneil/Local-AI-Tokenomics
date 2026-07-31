@@ -1,0 +1,34 @@
+{
+  "client": "zava",
+  "display_name": "Zava",
+  "industry": "financial_services",
+  "subtitle": "Local AI on Surface \u2014 the financial case",
+  "tagline": "Pricing agentic AI across Engineering, Markets, and Risk \u2014 and what moves on-device.",
+  "brand": {
+    "primary": "#1B4D89",
+    "primary_soft": "#D7E3F4",
+    "secondary": "#2E6CA4",
+    "dark": "#0A1F44",
+    "accent": "#1E7A46",
+    "warning": "#C2922E",
+    "bg": "#F4F6FA",
+    "ink": "#16213A"
+  },
+  "scenario": {
+    "business_days": 250,
+    "price_decline_yoy": 0.25,
+    "task_growth_yoy": 1.00,
+    "local_complex_absorption": [0.0, 0.40, 0.65]
+  },
+  "fleet": [
+    {"persona": "engineer",         "label": "Engineering / Code-Gen Developer", "count": 3000, "silicon": "nvidia",        "local_size": "M"},
+    {"persona": "analyst",          "label": "Markets / Trading Desk",           "count": 3500, "silicon": "panther_lake",  "local_size": "S"},
+    {"persona": "analyst",          "label": "Risk & Compliance",                "count": 5000, "silicon": "panther_lake",  "local_size": "S"},
+    {"persona": "knowledge_worker", "label": "Asset & Wealth Management",        "count": 7500, "silicon": "panther_lake",  "local_size": "S"},
+    {"persona": "frontline",        "label": "Operations & Banking Ops",         "count": 9000, "silicon": "snapdragon_x2", "local_size": "XS"}
+  ],
+  "governance_context": {
+    "regulations": ["SEC", "FINRA", "MiFID II"],
+    "data_sensitivity": "Client, trading, and proprietary source code never leave the firm's Surface devices."
+  }
+}

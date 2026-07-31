@@ -1,0 +1,17 @@
+{
+  "stamp": "SCOPE proprietary calibration, stamped 2026-07-02. These coefficients are the tunable secret sauce of the Surface On-Device Compute Forecaster. They are deliberately conservative: they model realized throughput, not datasheet peaks, so the on-device case has to earn the win.",
+  "note": "Physics: prefill is compute-bound on the accelerator (TOPS); decode is memory-bandwidth-bound (one weight pass per generated token); a model is hostable only if it fits in usable memory AND decodes at or above the floor for its class. Two decode floors: routine/interactive sizes (XS/S, chat-latency) must clear min_decode_tok_s; the capable/agentic size (M, 14-20B background reasoning) only needs min_decode_tok_s_agentic, so a 14-20B model that FITS on a 32 GB+ Intel/Snapdragon Surface is hostable (M) even though it decodes below the interactive floor. Heavy sizes (L/XL/XXL) require NVIDIA silicon. busy_seconds/day vs duty-cycle capacity gives Saturation; a size is recommended by covering coverage_percentile of the day's local compute.",
+  "ops_per_param_per_token": 2.0,
+  "npu_prefill_efficiency": 0.35,
+  "mem_bandwidth_efficiency": 0.70,
+  "duty_cycle": 0.30,
+  "active_hours_default": 8.0,
+  "min_decode_tok_s": 10.0,
+  "min_decode_tok_s_agentic": 7.0,
+  "memory_usable_fraction": 0.70,
+  "kv_overhead_factor": 1.15,
+  "coverage_percentile": 0.80,
+  "saturation_warn": 0.70,
+  "saturation_max": 1.00,
+  "task_growth_yoy_default": 1.00
+}

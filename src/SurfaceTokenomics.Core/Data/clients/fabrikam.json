@@ -1,0 +1,58 @@
+{
+  "client": "fabrikam",
+  "display_name": "Fabrikam",
+  "industry": "professional_services",
+  "subtitle": "Local AI on Surface — the financial case",
+  "logo": {
+    "text": "FA",
+    "bg": "#37474F",
+    "fg": "#FFFFFF"
+  },
+  "subscription": {
+    "label": "Microsoft 365 E5 + Copilot",
+    "per_seat_per_year": 1200,
+    "enabled": true,
+    "note": "Fabrikam is on Microsoft 365 E5 + Copilot across the board. This flat per-seat Subscription is the cloud baseline Surface Local AI complements — not replaces. Representative $100/user/month all-in, stamped; verify before customer use."
+  },
+  "tagline": "Pricing agentic AI across the firm — with code generation at the edge, Intel today and Snapdragon on the horizon, and client data that never leaves the device.",
+  "profile": "Global professional-services firm. Audit, Tax, Strategy & Transactions, and a large Technology Consulting + Data & AI arm. Device model: Knowledge Workers (Tax, Assurance) on Surface Laptop for Business / Mainstream Mid; mobile audit field staff on Surface Pro for Business / Mainstream High (Snapdragon X2) for all-day battery and LTE in the field; Developers and heavy analysts (Tech Consulting, S&T, Forensics) on Surface Laptop for Business high-spec / Mainstream High (Intel Ultra, 32 GB) so a 14-20B coder runs on-device; Partners on Surface Laptop for Business / Premium. Independence, client confidentiality and offline fieldwork make local-first non-negotiable; code generation on-device is a stated priority.",
+  "brand": {
+    "primary": "#1F3A5F",
+    "primary_soft": "#E3E9F1",
+    "secondary": "#37474F",
+    "dark": "#132339",
+    "accent": "#1E7A46",
+    "warning": "#B5851F",
+    "bg": "#F4F6F9",
+    "ink": "#1F3A5F"
+  },
+  "scenario": {
+    "business_days": 250,
+    "price_decline_yoy": 0.25,
+    "task_growth_yoy": 1.0,
+    "edge_tier": "departmental",
+    "local_complex_absorption": [
+      0.0,
+      0.45,
+      0.7
+    ]
+  },
+  "fleet": [
+    {"persona": "mobile_worker",    "label": "Audit Associates & Field (mobile)",   "count": 14000, "silicon": "snapdragon_x2", "local_size": "S"},
+    {"persona": "knowledge_worker", "label": "Tax & Advisory",                       "count": 8000,  "silicon": "panther_lake",  "local_size": "S"},
+    {"persona": "knowledge_worker", "label": "Assurance Managers & Knowledge",       "count": 6000,  "silicon": "panther_lake",  "local_size": "S"},
+    {"persona": "engineer",         "label": "Strategy & Transactions / M&A",        "count": 6000,  "silicon": "panther_lake",  "local_size": "M", "tasks_per_day": 14, "routine_share": 0.55},
+    {"persona": "engineer",         "label": "Risk, Forensics & eDiscovery",         "count": 5000,  "silicon": "panther_lake",  "local_size": "M", "tasks_per_day": 14, "routine_share": 0.50},
+    {"persona": "engineer",         "label": "Technology Consulting & Data/AI Eng",  "count": 9000,  "silicon": "panther_lake",  "local_size": "M"},
+    {"persona": "executive",        "label": "Partners & Engagement Leadership",     "count": 2000,  "silicon": "panther_lake",  "local_size": "S"}
+  ],
+  "governance_context": {
+    "regulations": [
+      "PCAOB",
+      "IAASB",
+      "SEC",
+      "GDPR"
+    ],
+    "data_sensitivity": "Audit evidence, client tax and deal data, source code and eDiscovery material stay on Fabrikam hardware — never a third-party cloud."
+  }
+}

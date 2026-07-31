@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surface AI Factory — Unmetered Intelligence (Partner Co-Sell)</title>
+<style>
+  :root{
+    --navy:#0A1F44; --navy2:#0d3a52; --teal:#0E7C86; --teal-soft:#DFF1F2;
+    --amber:#B8791E; --amber-soft:#FBEFD6; --blue:#0078D4; --green:#1E7A46;
+    --ink:#16213A; --muted:#5b6577; --line:#E2E6EE; --bg:#FFFFFF; --soft:#F3F6F8;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:#aab1bd;color:var(--ink);
+    font-family:"Segoe UI",-apple-system,Roboto,Helvetica,Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sheet{width:8.5in;min-height:11in;margin:0 auto;background:var(--bg);position:relative;overflow:hidden}
+  @page{size:Letter;margin:0}
+  @media print{html,body{background:#fff}.sheet{margin:0}}
+
+  .lockup{display:flex;align-items:center;justify-content:space-between;padding:14px 0.5in;border-bottom:1px solid var(--line)}
+  .ms{display:flex;align-items:center;gap:16px}
+  .ms .logo{display:flex;align-items:center;gap:8px}
+  .grid4{width:21px;height:21px;display:grid;grid-template-columns:1fr 1fr;gap:2px}
+  .grid4 span{display:block;border-radius:1px}
+  .g-a{background:#F25022}.g-b{background:#7FBA00}.g-c{background:#00A4EF}.g-d{background:#FFB900}
+  .ms .word{font-size:17px;color:#5b6577;font-weight:400}
+  .divider{width:1px;height:22px;background:var(--line)}
+  .surface{font-size:17px;font-weight:600;color:var(--navy)}
+  .factory{display:flex;align-items:center;gap:8px;background:var(--navy);color:#fff;border-radius:999px;padding:6px 13px}
+  .factory svg{color:#5fd0c6}
+  .factory b{font-size:12.5px;font-weight:600;letter-spacing:.3px}
+
+  .hero{background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:0.32in 0.5in 0.26in;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;
+    background:linear-gradient(90deg,var(--teal) 0%,var(--teal) 55%,var(--amber) 55%,var(--amber) 100%)}
+  .hero::before{content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;
+    background:radial-gradient(circle,rgba(57,208,198,.30),transparent 68%)}
+  .ribbon{position:absolute;top:0.32in;right:0.5in;background:#39D0C6;color:#06303a;font-size:10px;
+    font-weight:700;letter-spacing:2px;padding:4px 11px;border-radius:5px}
+  .eyebrow{font-size:10.5px;letter-spacing:2.6px;text-transform:uppercase;color:#7fd6dc;font-weight:600;margin-bottom:9px}
+  .eyebrow b{color:#ffd27a}
+  .tagline{font-size:38px;line-height:1.0;font-weight:800;letter-spacing:-.8px;margin:0}
+  .tagline .em{color:#39D0C6}
+  .hsub{margin:10px 0 0;color:#cdd9ea;font-size:13px;max-width:6.6in;line-height:1.5}
+  .hsub b{color:#fff}
+
+  .body{padding:0.22in 0.5in 0.12in}
+  .sec-label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 8px;display:flex;align-items:center;gap:8px}
+  .sec-label::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  .engine{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:13px}
+  .part{border:1px solid var(--line);border-radius:10px;padding:11px 13px;background:#fff}
+  .part .badge{font-size:9px;font-weight:800;letter-spacing:1px;color:#fff;padding:2px 8px;border-radius:999px;display:inline-block;margin-bottom:6px}
+  .p1 .badge{background:var(--muted)}.p2 .badge{background:var(--teal)}
+  .part h3{margin:0 0 3px;font-size:13.5px;color:var(--navy)}
+  .part p{margin:0;font-size:10.5px;line-height:1.4;color:var(--ink)}
+  .part p b{color:var(--navy)}
+
+  .attach{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:6px}
+  .chip{border:1px solid var(--line);border-radius:9px;padding:9px 11px;background:#fff;border-top:3px solid var(--teal)}
+  .chip.amber{border-top-color:var(--amber)}.chip.blue{border-top-color:var(--blue)}
+  .chip h4{margin:0 0 2px;font-size:12px;color:var(--navy)}
+  .chip small{font-size:9.5px;color:var(--muted);line-height:1.3;display:block}
+  .attach-note{font-size:10px;color:var(--muted);margin:7px 0 11px}
+  .attach-note b{color:var(--amber)}
+
+  .grid2{display:grid;grid-template-columns:1.15fr 0.85fr;gap:18px}
+  .steps{display:flex;flex-direction:column;gap:8px}
+  .step{display:flex;gap:10px;align-items:flex-start}
+  .step .n{flex-shrink:0;width:22px;height:22px;border-radius:50%;background:var(--navy);color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .step .t{font-size:11px;line-height:1.4}.step .t b{color:var(--navy)}
+  .qual{background:var(--soft);border:1px solid var(--line);border-radius:9px;padding:10px 12px}
+  .qual .sl{font-size:9.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:6px}
+  .qual li{font-size:10.5px;line-height:1.35;margin-bottom:4px;color:var(--ink)}
+  .qual ul{margin:0;padding-left:15px}
+
+  .proof{background:var(--teal-soft);border:1px solid #c4e3e5;border-radius:9px;padding:11px 13px;margin-top:16px}
+  .proof .row{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .proof .big{font-size:17px;font-weight:800;color:var(--teal)}
+  .proof .txt{font-size:10.5px;color:#1c4448;line-height:1.4}
+  .proof .txt b{color:var(--navy)}
+
+  /* Surface AI Factory journey */
+  .journey{margin:16px 0.5in 0;border:1px solid var(--line);border-radius:11px;padding:13px 15px;background:var(--soft)}
+  .journey .jl{font-size:9.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:10px}
+  .jrow{display:flex;align-items:stretch;gap:7px}
+  .jstep{flex:1;border-radius:8px;padding:9px 6px;text-align:center;background:#fff;border:1px solid var(--line)}
+  .jstep .jn{font-size:8px;color:var(--muted);font-weight:700;letter-spacing:.4px}
+  .jstep .jt{font-size:11px;font-weight:600;color:var(--navy);margin-top:2px;line-height:1.1}
+  .jstep.active{background:var(--navy);border-color:var(--navy)}
+  .jstep.active .jn{color:#5fd0c6}.jstep.active .jt{color:#fff}
+  .jstep .here{display:none}
+  .jstep.active .here{display:block;font-size:7.5px;color:#ffd27a;font-weight:700;margin-top:3px;letter-spacing:.6px}
+
+  .cta{margin:13px 0.5in 0;background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;border-radius:11px;
+    padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .cta .l{font-size:11.5px;line-height:1.45;color:#d4deec;max-width:5.1in}
+  .cta .l b{color:#fff}
+  .cta .btn{flex-shrink:0;background:var(--teal);color:#fff;font-weight:700;font-size:12.5px;padding:11px 16px;border-radius:8px;text-align:center;line-height:1.2}
+  .cta .btn small{display:block;font-weight:400;font-size:9px;color:#bfeef0;margin-top:2px}
+
+  .foot{padding:9px 0.5in 0.3in;color:#8893a5;font-size:8px;line-height:1.4}
+  .foot b{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="lockup">
+    <div class="ms">
+      <div class="logo">
+        <div class="grid4"><span class="g-a"></span><span class="g-b"></span><span class="g-c"></span><span class="g-d"></span></div>
+        <span class="word">Microsoft</span>
+      </div>
+      <div class="divider"></div>
+      <span class="surface">Surface</span>
+    </div>
+    <div class="factory">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 20V8l8-4 8 4v12M4 20h16M9 20v-5h6v5M8 11h.01M12 11h.01M16 11h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <b>Surface AI Factory</b>
+    </div>
+  </div>
+
+  <div class="hero">
+    <span class="ribbon">PARTNER CO-SELL</span>
+    <div class="eyebrow">Surface AI Factory&nbsp;&nbsp;·&nbsp;&nbsp;Offering 04 — <b>Prove</b>&nbsp;&nbsp;·&nbsp;&nbsp;Tokenomics</div>
+    <h1 class="tagline">Sell <span class="em">Unmetered Intelligence</span>.</h1>
+    <p class="hsub">Every refresh is now an AI-placement decision. <b>One motion, three attach points</b> —
+      the Surface fleet, a services workshop, and right-sized cloud — backed by a native app you run live
+      on the device in the room.</p>
+  </div>
+
+  <div class="body">
+    <div class="sec-label">The engine you run with the client · repeatable per account</div>
+    <div class="engine">
+      <div class="part p1">
+        <span class="badge">PART 1</span>
+        <h3>Token Calculator</h3>
+        <p>Exposes the <b>memory tax</b> — what agents really cost in the cloud as they loop and re-read their own history. Opens the conversation.</p>
+      </div>
+      <div class="part p2">
+        <span class="badge">PART 2 · SURFACE</span>
+        <h3>Surface Tokenomics (native app)</h3>
+        <p>A <b>WinUI app for Intel &amp; Snapdragon Surface</b> — persona-driven calculator + a client-branded board deck, one engine, numbers always in harmony. Swap a config; re-cost the next account in minutes.</p>
+      </div>
+    </div>
+
+    <div class="sec-label">What you attach · Surface silicon</div>
+    <div class="attach">
+      <div class="chip"><h4>Snapdragon X2</h4><small>Baseline Copilot+ — the refresh itself, table stakes for every seat.</small></div>
+      <div class="chip blue"><h4>Intel Core Ultra Series 3</h4><small>vPro mid-tier; manageability + complex on-device work.</small></div>
+      <div class="chip amber"><h4>NVIDIA</h4><small>Heavy on-device tier for developers &amp; analysts (near-future).</small></div>
+    </div>
+    <p class="attach-note">Only the <b>incremental upgrade</b> over the baseline counts as "AI cost" — an honest CFO conversation, not a fleet-wide sticker shock.</p>
+
+    <div class="grid2">
+      <div>
+        <div class="sec-label">How to run the play</div>
+        <div class="steps">
+          <div class="step"><div class="n">1</div><div class="t"><b>Qualify.</b> Fleet size, agent ambitions, current cloud-token spend, refresh timing.</div></div>
+          <div class="step"><div class="n">2</div><div class="t"><b>Run it live.</b> Drive the app on the device. Stress the skeptic's case — let the model try to lose, watch it still win.</div></div>
+          <div class="step"><div class="n">3</div><div class="t"><b>Book the workshop.</b> Score their workloads across six evaluators; land the Surface BOM + the services engagement.</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="qual">
+          <div class="sl">Qualify in 30 seconds</div>
+          <ul>
+            <li>Deploying <b>agents</b>, not just chatbots?</li>
+            <li>Is cloud <b>token spend</b> already a line item?</li>
+            <li>Device <b>refresh</b> in the next 12 months?</li>
+            <li><b>Regulated</b> or sensitive data on the line?</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="proof">
+      <div class="row">
+        <span class="big">+$38.7M&nbsp;·&nbsp;15-mo payback</span>
+        <span class="txt">On an illustrative <b>28,000-seat</b> firm, the model shows a 3-year net of +$38.7M on a
+          <b>$2.4M</b> Surface premium — ~28,000 devices + a services engagement, with cloud spend
+          <b>rationalized, not lost.</b></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="journey">
+    <div class="jl">The Surface AI Factory — five offerings you can co-sell, one connected motion</div>
+    <div class="jrow">
+      <div class="jstep"><div class="jn">01 · DISCOVER</div><div class="jt">Explore</div></div>
+      <div class="jstep"><div class="jn">02 · ENVISION</div><div class="jt">Workshop</div></div>
+      <div class="jstep"><div class="jn">03 · BUILD</div><div class="jt">Dev Kickstarter</div></div>
+      <div class="jstep active"><div class="jn">04 · PROVE</div><div class="jt">Tokenomics</div><span class="here">YOU ARE HERE</span></div>
+      <div class="jstep"><div class="jn">05 · SCALE</div><div class="jt">Train the Trainer</div></div>
+    </div>
+  </div>
+
+  <div class="cta">
+    <div class="l"><b>Bring the Factory to your next account.</b> Engage your Microsoft Surface co-sell desk to
+      tailor the app and deck to the customer, and to scope the Workload Routing Workshop together.</div>
+    <div class="btn">Engage Co-Sell Desk<small>Microsoft Surface partner team</small></div>
+  </div>
+
+  <div class="foot">
+    <b>Surface AI Factory · Unmetered Intelligence — partner enablement, illustrative.</b> Proof figures are
+    generated by the Surface Tokenomics engine for a fictional 28,000-seat firm; every number is computed, none
+    hand-typed, and the model deliberately favors the cloud. Surface and cloud pricing are stamped placeholders —
+    verify against live pricing and program terms before quoting. The NVIDIA Surface tier is pending. Not a
+    binding offer. © 2026 Microsoft. Microsoft, the Microsoft logo, and Surface are trademarks of the Microsoft
+    group of companies.
+  </div>
+</div>
+</body>
+</html>

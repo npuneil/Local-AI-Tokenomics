@@ -1,0 +1,27 @@
+{
+  "stamp": "PLACEHOLDER CLOUD RATES. Verify against live provider pricing before customer use. Stamped 2026-06-21.",
+  "note": "USD per 1,000,000 tokens. Caching mechanics: write premium on first turn + new tail; read rate on cached prefix.",
+  "tiers": {
+    "frontier": {
+      "label": "Cloud Frontier Reasoning",
+      "input_base": 5.00,
+      "input_cache_write": 6.25,
+      "input_cache_read": 0.50,
+      "output_base": 30.00
+    },
+    "flagship": {
+      "label": "Cloud Enterprise Flagship",
+      "input_base": 3.00,
+      "input_cache_write": 3.75,
+      "input_cache_read": 0.30,
+      "output_base": 15.00
+    },
+    "budget": {
+      "label": "Cloud Commodity Budget",
+      "input_base": 0.15,
+      "input_cache_write": 0.1875,
+      "input_cache_read": 0.015,
+      "output_base": 0.60
+    }
+  }
+}

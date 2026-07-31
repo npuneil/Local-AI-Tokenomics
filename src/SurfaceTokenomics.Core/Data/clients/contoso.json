@@ -1,0 +1,36 @@
+{
+  "client": "contoso",
+  "display_name": "Contoso",
+  "industry": "manufacturing",
+  "subtitle": "Local AI on Surface \u2014 the financial case",
+  "tagline": "A legacy manufacturer's first real AI move \u2014 modernizing on Surface, starting local.",
+  "profile": "Legacy industrial enterprise, early in its AI journey. Frontline-heavy workforce on the baseline Copilot+ Surface; a cautious local-first bet that still pays back.",
+  "brand": {
+    "primary": "#54657A",
+    "primary_soft": "#DCE2E8",
+    "secondary": "#3E5871",
+    "dark": "#28323C",
+    "accent": "#1E7A46",
+    "warning": "#B97C14",
+    "bg": "#F5F6F7",
+    "ink": "#222A33"
+  },
+  "scenario": {
+    "business_days": 250,
+    "price_decline_yoy": 0.25,
+    "task_growth_yoy": 1.00,
+    "local_complex_absorption": [0.0, 0.30, 0.50]
+  },
+  "fleet": [
+    {"persona": "frontline",        "label": "Plant & Field Operations",       "count": 12000, "silicon": "snapdragon_x2", "local_size": "XS"},
+    {"persona": "knowledge_worker", "label": "Back-Office & Administration",    "count": 4000,  "silicon": "snapdragon_x2", "local_size": "S"},
+    {"persona": "analyst",          "label": "Supply Chain & Procurement",      "count": 1500,  "silicon": "panther_lake",  "local_size": "M"},
+    {"persona": "analyst",          "label": "Quality & Compliance",            "count": 1200,  "silicon": "panther_lake",  "local_size": "M"},
+    {"persona": "engineer",         "label": "IT & Industrial Engineering",     "count": 800,   "silicon": "nvidia",        "local_size": "M"},
+    {"persona": "executive",        "label": "Plant & Division Leadership",     "count": 500,   "silicon": "panther_lake",  "local_size": "S"}
+  ],
+  "governance_context": {
+    "regulations": ["ISO 27001", "OSHA", "GDPR"],
+    "data_sensitivity": "Proprietary process data, supplier contracts, and plant-floor footage stay on the device or on-site."
+  }
+}

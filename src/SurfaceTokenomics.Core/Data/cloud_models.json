@@ -1,0 +1,26 @@
+{
+  "stamp": "Approximate public list prices, USD per 1,000,000 tokens, stamped 2026-06-22. For live discussion only \u2014 verify against the provider's current pricing page before any customer commitment. Cache read/write rates are derived (read \u2248 0.10x input, write \u2248 1.25x input).",
+  "note": "role is a suggested placement: frontier = complex/reasoning, flagship = capable routine, budget = cheap commodity routine. Customers can assign any model to any role, or enter their own rates.",
+  "models": [
+    { "id": "default", "label": "Default (built-in placeholder rate card)", "vendor": "", "role": "any", "input_per_m": null, "output_per_m": null },
+
+    { "id": "gpt-4o", "label": "OpenAI GPT-4o", "vendor": "OpenAI", "role": "flagship", "input_per_m": 2.50, "output_per_m": 10.00 },
+    { "id": "gpt-4o-mini", "label": "OpenAI GPT-4o mini", "vendor": "OpenAI", "role": "budget", "input_per_m": 0.15, "output_per_m": 0.60 },
+    { "id": "gpt-4.1", "label": "OpenAI GPT-4.1", "vendor": "OpenAI", "role": "flagship", "input_per_m": 2.00, "output_per_m": 8.00 },
+    { "id": "gpt-4.1-mini", "label": "OpenAI GPT-4.1 mini", "vendor": "OpenAI", "role": "budget", "input_per_m": 0.40, "output_per_m": 1.60 },
+    { "id": "gpt-4.1-nano", "label": "OpenAI GPT-4.1 nano", "vendor": "OpenAI", "role": "budget", "input_per_m": 0.10, "output_per_m": 0.40 },
+    { "id": "o3", "label": "OpenAI o3 (reasoning)", "vendor": "OpenAI", "role": "frontier", "input_per_m": 10.00, "output_per_m": 40.00 },
+    { "id": "o4-mini", "label": "OpenAI o4-mini (reasoning)", "vendor": "OpenAI", "role": "flagship", "input_per_m": 1.10, "output_per_m": 4.40 },
+
+    { "id": "claude-opus-4", "label": "Anthropic Claude Opus 4", "vendor": "Anthropic", "role": "frontier", "input_per_m": 15.00, "output_per_m": 75.00 },
+    { "id": "claude-sonnet-4", "label": "Anthropic Claude Sonnet 4", "vendor": "Anthropic", "role": "flagship", "input_per_m": 3.00, "output_per_m": 15.00 },
+    { "id": "claude-haiku-3.5", "label": "Anthropic Claude Haiku 3.5", "vendor": "Anthropic", "role": "budget", "input_per_m": 0.80, "output_per_m": 4.00 },
+
+    { "id": "gemini-2.5-pro", "label": "Google Gemini 2.5 Pro", "vendor": "Google", "role": "frontier", "input_per_m": 1.25, "output_per_m": 10.00 },
+    { "id": "gemini-2.5-flash", "label": "Google Gemini 2.5 Flash", "vendor": "Google", "role": "budget", "input_per_m": 0.30, "output_per_m": 2.50 },
+
+    { "id": "deepseek-v3", "label": "DeepSeek-V3", "vendor": "DeepSeek", "role": "budget", "input_per_m": 0.27, "output_per_m": 1.10 },
+    { "id": "mistral-large", "label": "Mistral Large", "vendor": "Mistral", "role": "flagship", "input_per_m": 2.00, "output_per_m": 6.00 },
+    { "id": "llama-3.3-70b", "label": "Llama 3.3 70B (hosted)", "vendor": "Meta / host", "role": "budget", "input_per_m": 0.20, "output_per_m": 0.60 }
+  ]
+}

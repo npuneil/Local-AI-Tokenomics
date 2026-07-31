@@ -1,0 +1,538 @@
+{
+  "stamp": "Named-workload spine, stamped 2026-06-22. The same twelve workloads the Artifact Harness, the Surface pitch deck and the live demos share — each workload tagged universal or by industries[] for the Rule 12 relevance filter.",
+  "note": "tier governs where a workload draws its volume and whether it can leave the cloud meter. routine = XS/S on-device, runs fully local at zero variable cost. complex = M/L on-prem (desktop or departmental), the share the placement boundary absorbs over time. residual = XL cloud frontier, the genuine frontier work we reserve for the cloud and never claim as a local saving. weight = relative task share (harness 'volume'); local_pct = harness 'localPct'; personas = which fleet archetypes run it (drives seats touched + which workloads appear).",
+  "library": [
+    {
+      "id": "chatbot",
+      "roi": 4,
+      "difficulty": 2,
+      "label": "Customer-Service Chatbot",
+      "dept": "Support · CX",
+      "size": "XS · S",
+      "leaf": "ondevice",
+      "tier": "routine",
+      "weight": 24,
+      "local_pct": 95,
+      "silicon": [
+        "snapdragon_x2",
+        "panther_lake"
+      ],
+      "personas": [
+        "frontline",
+        "clinical",
+        "knowledge_worker",
+        "executive"
+      ],
+      "demo": "live",
+      "evaluators": [
+        "Economics",
+        "Latency"
+      ],
+      "deck_title": "Deflect tickets on-device",
+      "deck_track": "Every routine reply runs on the Surface NPU — no per-token meter, no round-trip. The cloud bill that never accrued is the slide.",
+      "universal": false,
+      "industries": [
+        "retail",
+        "financial_services",
+        "public_sector",
+        "insurance",
+        "healthcare",
+        "higher_education",
+        "fleet_mobility"
+      ]
+    },
+    {
+      "id": "notes",
+      "roi": 5,
+      "difficulty": 1,
+      "label": "Meeting Notes & Summaries",
+      "dept": "Workforce",
+      "size": "XS · S",
+      "leaf": "ondevice",
+      "tier": "routine",
+      "weight": 18,
+      "local_pct": 97,
+      "silicon": [
+        "snapdragon_x2",
+        "panther_lake"
+      ],
+      "personas": [
+        "frontline",
+        "clinical",
+        "knowledge_worker",
+        "analyst",
+        "engineer",
+        "executive"
+      ],
+      "demo": "live",
+      "evaluators": [
+        "Data",
+        "Offline"
+      ],
+      "deck_title": "Private notes that never leave the device",
+      "deck_track": "Transcribe + summarize with Foundry Local; sensitive talk never touches the cloud. Phi-class SLM on the NPU.",
+      "universal": true,
+      "industries": []
+    },
+    {
+      "id": "docqa",
+      "roi": 4,
+      "difficulty": 3,
+      "label": "Document Q&A (RAG)",
+      "dept": "Knowledge work",
+      "size": "S · M",
+      "leaf": "ondevice",
+      "tier": "routine",
+      "weight": 16,
+      "local_pct": 88,
+      "silicon": [
+        "snapdragon_x2",
+        "panther_lake",
+        "nvidia"
+      ],
+      "personas": [
+        "frontline",
+        "clinical",
+        "knowledge_worker",
+        "analyst",
+        "executive"
+      ],
+      "demo": "live",
+      "evaluators": [
+        "Proximity",
+        "Data"
+      ],
+      "deck_title": "Ask your own files, locally",
+      "deck_track": "Local embeddings + retrieval over the user's own corpus. Grounded answers, zero data egress.",
+      "universal": true,
+      "industries": []
+    },
+    {
+      "id": "contract",
+      "roi": 5,
+      "difficulty": 4,
+      "label": "Contract Analysis",
+      "dept": "Legal",
+      "size": "M · L",
+      "leaf": "departmental",
+      "tier": "complex",
+      "weight": 9,
+      "local_pct": 80,
+      "silicon": [
+        "panther_lake",
+        "snapdragon_x2",
+        "nvidia"
+      ],
+      "personas": [
+        "analyst",
+        "knowledge_worker"
+      ],
+      "demo": "live",
+      "evaluators": [
+        "Data",
+        "Capability"
+      ],
+      "deck_title": "Keep every contract in the building",
+      "deck_track": "Clause extraction + risk review on a departmental Surface RTX Spark Dev Box. 70B-to-120B-class open-weights in this planner, nothing to the cloud.",
+      "universal": false,
+      "industries": [
+        "professional_services",
+        "financial_services",
+        "insurance",
+        "public_sector",
+        "manufacturing",
+        "higher_education",
+        "fleet_mobility"
+      ]
+    },
+    {
+      "id": "claims",
+      "roi": 4,
+      "difficulty": 3,
+      "label": "Insurance Claim Triage",
+      "dept": "Claims · Ops",
+      "size": "M",
+      "leaf": "desktop",
+      "tier": "complex",
+      "weight": 14,
+      "local_pct": 84,
+      "silicon": [
+        "panther_lake",
+        "snapdragon_x2",
+        "nvidia"
+      ],
+      "personas": [
+        "frontline",
+        "analyst"
+      ],
+      "demo": "soon",
+      "evaluators": [
+        "Data",
+        "Economics"
+      ],
+      "deck_title": "Triage claims without the cloud meter",
+      "deck_track": "Extract, classify and route claims on a desk-side GPU. Volume that would dominate a token bill, run at fixed cost.",
+      "universal": false,
+      "industries": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "clinical",
+      "roi": 4,
+      "difficulty": 4,
+      "label": "Clinical Note-Taking",
+      "dept": "Healthcare",
+      "size": "S · M",
+      "leaf": "ondevice",
+      "tier": "routine",
+      "weight": 11,
+      "local_pct": 96,
+      "silicon": [
+        "snapdragon_x2",
+        "panther_lake"
+      ],
+      "personas": [
+        "frontline",
+        "clinical"
+      ],
+      "demo": "live",
+      "evaluators": [
+        "PHI",
+        "Offline"
+      ],
+      "deck_title": "Ambient clinical notes, PHI stays put",
+      "deck_track": "Draft the encounter note on-device; PHI never leaves the Surface. HIPAA posture by architecture.",
+      "universal": false,
+      "industries": [
+        "healthcare"
+      ]
+    },
+    {
+      "id": "code",
+      "roi": 5,
+      "difficulty": 4,
+      "label": "Code Generation at the Edge",
+      "dept": "Engineering",
+      "size": "M · L",
+      "leaf": "desktop",
+      "tier": "complex",
+      "weight": 13,
+      "local_pct": 78,
+      "silicon": [
+        "panther_lake",
+        "snapdragon_x2",
+        "nvidia"
+      ],
+      "personas": [
+        "engineer"
+      ],
+      "demo": "live",
+      "evaluators": [
+        "IP",
+        "Capability"
+      ],
+      "deck_title": "Code generation at the edge",
+      "deck_track": "Today: completion + review on Snapdragon and Intel — S·M code models on the NPU/iGPU, source never leaves the laptop. Next: larger L/XL-class models running locally on an unpriced RTX laptop concept or pre-release Surface RTX Spark Dev Box.",
+      "universal": true,
+      "industries": []
+    },
+    {
+      "id": "idverify",
+      "roi": 3,
+      "difficulty": 2,
+      "label": "Identity Verification",
+      "dept": "Security",
+      "size": "XS · S",
+      "leaf": "ondevice",
+      "tier": "routine",
+      "weight": 7,
+      "local_pct": 99,
+      "silicon": [
+        "snapdragon_x2",
+        "panther_lake"
+      ],
+      "personas": [
+        "frontline",
+        "clinical"
+      ],
+      "demo": "live",
+      "evaluators": [
+        "Biometric",
+        "Real-time"
+      ],
+      "deck_title": "Verify identity, biometrics on-device",
+      "deck_track": "NPU-backed face / document match. The template never leaves the Surface — privacy by design.",
+      "universal": false,
+      "industries": [
+        "retail",
+        "financial_services",
+        "public_sector",
+        "healthcare",
+        "higher_education",
+        "fleet_mobility"
+      ]
+    },
+    {
+      "id": "translate",
+      "roi": 3,
+      "difficulty": 2,
+      "label": "Field Translation",
+      "dept": "Field · Global",
+      "size": "XS · S",
+      "leaf": "ondevice",
+      "tier": "routine",
+      "weight": 8,
+      "local_pct": 98,
+      "silicon": [
+        "snapdragon_x2",
+        "panther_lake"
+      ],
+      "personas": [
+        "frontline"
+      ],
+      "demo": "live",
+      "evaluators": [
+        "Offline",
+        "Data"
+      ],
+      "deck_title": "Translate anywhere, even off-grid",
+      "deck_track": "Speech + text translation entirely on-device. Works on a factory floor or a remote site with no signal.",
+      "universal": false,
+      "industries": [
+        "manufacturing",
+        "retail",
+        "public_sector",
+        "logistics",
+        "higher_education",
+        "fleet_mobility"
+      ]
+    },
+    {
+      "id": "finreport",
+      "roi": 4,
+      "difficulty": 3,
+      "label": "Financial Report Drafting",
+      "dept": "Finance",
+      "size": "L",
+      "leaf": "departmental",
+      "tier": "complex",
+      "weight": 6,
+      "local_pct": 82,
+      "silicon": [
+        "panther_lake",
+        "snapdragon_x2",
+        "nvidia"
+      ],
+      "personas": [
+        "analyst",
+        "executive"
+      ],
+      "demo": "soon",
+      "evaluators": [
+        "Data",
+        "Capability"
+      ],
+      "deck_title": "Draft the numbers in-house",
+      "deck_track": "Narrative + variance drafting over sensitive ledgers on a shared Surface RTX Spark Dev Box. Large context, kept private.",
+      "universal": false,
+      "industries": [
+        "professional_services",
+        "financial_services",
+        "manufacturing",
+        "retail",
+        "public_sector",
+        "higher_education",
+        "fleet_mobility"
+      ]
+    },
+    {
+      "id": "inspect",
+      "roi": 4,
+      "difficulty": 3,
+      "label": "Visual Quality Inspection",
+      "dept": "Manufacturing",
+      "size": "S · M",
+      "leaf": "ondevice",
+      "tier": "routine",
+      "weight": 9,
+      "local_pct": 93,
+      "silicon": [
+        "panther_lake",
+        "nvidia"
+      ],
+      "personas": [
+        "frontline",
+        "analyst"
+      ],
+      "demo": "soon",
+      "evaluators": [
+        "Sensor",
+        "Latency"
+      ],
+      "deck_title": "Catch defects at the edge",
+      "deck_track": "Vision model on the line scores frames as they're captured — no upload, no lag. Surface / edge NPU + GPU.",
+      "universal": false,
+      "industries": [
+        "manufacturing",
+        "fleet_mobility"
+      ]
+    },
+    {
+      "id": "research",
+      "roi": 2,
+      "difficulty": 5,
+      "label": "Deep Research Agent",
+      "dept": "Strategy",
+      "size": "XL",
+      "leaf": "cloud",
+      "tier": "residual",
+      "weight": 4,
+      "local_pct": 8,
+      "silicon": [
+        "panther_lake",
+        "snapdragon_x2",
+        "nvidia"
+      ],
+      "personas": [
+        "analyst",
+        "engineer",
+        "executive"
+      ],
+      "demo": "live",
+      "evaluators": [
+        "Fall-through"
+      ],
+      "deck_title": "Reserve the frontier for frontier work",
+      "deck_track": "Multi-step research escalates to Microsoft Foundry. Same SDK surface, so the router just swaps the endpoint — you only pay the cloud when it's truly earned.",
+      "universal": true,
+      "industries": []
+    },
+    {
+      "id": "tax_research",
+      "roi": 4,
+      "difficulty": 3,
+      "label": "Tax Research & Memo Drafting",
+      "dept": "Tax · Advisory",
+      "size": "S · M",
+      "leaf": "ondevice",
+      "tier": "routine",
+      "weight": 13,
+      "local_pct": 92,
+      "silicon": [
+        "snapdragon_x2",
+        "panther_lake"
+      ],
+      "personas": [
+        "knowledge_worker",
+        "executive"
+      ],
+      "demo": "live",
+      "evaluators": [
+        "Data",
+        "Offline"
+      ],
+      "industries": [
+        "professional_services"
+      ],
+      "deck_title": "Tax research that stays in the firm",
+      "deck_track": "Retrieve over the firm's tax library and draft the memo on-device — client tax positions never touch a third-party cloud.",
+      "universal": false
+    },
+    {
+      "id": "audit_evidence",
+      "roi": 5,
+      "difficulty": 4,
+      "label": "Audit Evidence Analysis",
+      "dept": "Assurance · Audit",
+      "size": "M · L",
+      "leaf": "departmental",
+      "tier": "complex",
+      "weight": 12,
+      "local_pct": 84,
+      "silicon": [
+        "panther_lake",
+        "snapdragon_x2",
+        "nvidia"
+      ],
+      "personas": [
+        "frontline",
+        "analyst"
+      ],
+      "demo": "soon",
+      "evaluators": [
+        "Data",
+        "Capability"
+      ],
+      "industries": [
+        "professional_services"
+      ],
+      "deck_title": "Audit evidence, analyzed in-house",
+      "deck_track": "Tie-outs, sampling and exception analysis over working papers on a departmental Surface RTX Spark Dev Box — audit evidence and independence preserved.",
+      "universal": false
+    },
+    {
+      "id": "ediscovery",
+      "roi": 4,
+      "difficulty": 4,
+      "label": "eDiscovery & Forensic Review",
+      "dept": "Risk · Forensics",
+      "size": "M · L",
+      "leaf": "departmental",
+      "tier": "complex",
+      "weight": 9,
+      "local_pct": 86,
+      "silicon": [
+        "panther_lake",
+        "snapdragon_x2",
+        "nvidia"
+      ],
+      "personas": [
+        "analyst"
+      ],
+      "demo": "soon",
+      "evaluators": [
+        "Data",
+        "Capability"
+      ],
+      "industries": [
+        "professional_services"
+      ],
+      "deck_title": "Review discovery sets without egress",
+      "deck_track": "First-pass relevance and privilege review over large document sets locally — privileged client material never leaves the firm's hardware.",
+      "universal": false
+    },
+    {
+      "id": "diligence",
+      "roi": 4,
+      "difficulty": 4,
+      "label": "M&A Due-Diligence Analysis",
+      "dept": "Strategy & Transactions",
+      "size": "L",
+      "leaf": "departmental",
+      "tier": "complex",
+      "weight": 8,
+      "local_pct": 80,
+      "silicon": [
+        "panther_lake",
+        "snapdragon_x2",
+        "nvidia"
+      ],
+      "personas": [
+        "analyst",
+        "executive"
+      ],
+      "demo": "soon",
+      "evaluators": [
+        "Data",
+        "Capability"
+      ],
+      "industries": [
+        "professional_services"
+      ],
+      "deck_title": "Diligence the data room in-house",
+      "deck_track": "Deep reasoning over a deal data room on a departmental box — material non-public information stays inside the firewall.",
+      "universal": false
+    }
+  ]
+}

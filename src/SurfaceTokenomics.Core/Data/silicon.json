@@ -1,0 +1,58 @@
+{
+  "stamp": "Representative Surface for Business commercial pricing and SCOPE sizing assumptions, stamped 2026-07-08. Surface Pro/Laptop Snapdragon X2 and Intel Core Ultra Series 3 align to public Microsoft Surface language; NPU TOPS are modeled at the documented Copilot+ PC floor (40+ TOPS) unless a vendor-specific device spec is published. Surface RTX Spark Dev Box is a Microsoft pre-release Surface product; Microsoft publicly documents the 100W thermal envelope, developer preload, Secured-core PC posture, and FCC authorization caveat. Its deeper compute/memory sizing values remain SCOPE planning assumptions until Microsoft publishes final specs.",
+  "baseline_tier": "snapdragon_x2",
+  "refresh_allowance": 1499,
+  "refresh_note": "The baseline AI-capable Surface (Surface Pro \u00b7 Snapdragon X2) is table stakes: the fleet refreshes onto an AI-capable Surface regardless of AI strategy, so it is charged at the baseline. The incremental premium the placement strategy actually adds = device_price - baseline_tier device_price. Full real device prices are shown in the silicon mix and the full-TCO view. Year One is a capability stand-up, not a savings claim.",
+  "matrix_note": "Two documented Surface dimensions: Surface Pro and Surface Laptop each have Snapdragon X2 and Intel Core Ultra Series 3 variants. NVIDIA appears as an unpriced concept laptop sizing tier plus the pre-release Surface RTX Spark Dev Box departmental edge tier; it is excluded from cost math until pricing is explicitly approved.",
+  "ram_options_gb": [8, 16, 32, 64],
+  "ram_pricing": {
+    "note": "Representative RAM add-on pricing for Snapdragon/Intel Surface devices, relative to a 16 GB reference. Directional \u2014 verify against the current Surface for Business configurator before customer use. Applied on top of each tier's device_price: price(tier, ram) = device_price - addon[tier.memory_gb] + addon[ram]. When a row keeps the tier's default RAM the add-on nets to zero, so nothing changes.",
+    "reference_gb": 16,
+    "addon_usd": { "8": -100, "16": 0, "32": 200, "64": 500 }
+  },
+  "fit_bands": {
+    "note": "Experience-quality bands from Copilot Cowork field guidance \u2014 DIRECTIONAL, not a hardware spec. Calibrated so a ~14B model reads 16 GB = Tight, 32 GB = Sweet spot, 64 GB = Excellent. ratio = (ram_gb * usable_fraction) / model.weight_gb; this is the optimistic 'does it fit comfortably' lens and is deliberately separate from the conservative SCOPE physics gate (which also enforces the interactive decode floor).",
+    "usable_fraction": 0.70,
+    "thresholds": { "tight": 1.0, "sweet": 1.4, "excellent": 2.5 }
+  },
+  "tiers": {
+    "snapdragon_x2": {
+      "label": "Surface Pro \u00b7 Snapdragon X2", "device": "Surface Pro", "silicon": "Snapdragon",
+      "sku": "Surface Pro for Business 13\" (next-generation Snapdragon X2, Arm64)", "vendor": "Qualcomm", "accelerator": "NPU",
+      "tops": 40, "mem_bandwidth_gbps": 135, "memory_gb": 16, "device_price": 1499,
+      "local_model_ceiling": "S", "placement": "on_device", "status": "real", "winml_ep": "QNNExecutionProvider"
+    },
+    "pro_intel": {
+      "label": "Surface Pro \u00b7 Intel", "device": "Surface Pro", "silicon": "Intel",
+      "sku": "Surface Pro for Business (next-generation Intel Core Ultra Series 3, vPro)", "vendor": "Intel", "accelerator": "NPU + iGPU",
+      "tops": 40, "mem_bandwidth_gbps": 120, "memory_gb": 16, "device_price": 1799,
+      "local_model_ceiling": "S", "placement": "on_device", "status": "real", "winml_ep": "OpenVINOExecutionProvider"
+    },
+    "laptop_snapdragon": {
+      "label": "Surface Laptop \u00b7 Snapdragon X2", "device": "Surface Laptop", "silicon": "Snapdragon",
+      "sku": "Surface Laptop for Business (next-generation Snapdragon X2, Arm64, 32 GB)", "vendor": "Qualcomm", "accelerator": "NPU",
+      "tops": 40, "mem_bandwidth_gbps": 135, "memory_gb": 32, "device_price": 1799,
+      "local_model_ceiling": "M", "placement": "on_device", "status": "real", "winml_ep": "QNNExecutionProvider"
+    },
+    "panther_lake": {
+      "label": "Surface Laptop \u00b7 Intel", "device": "Surface Laptop", "silicon": "Intel",
+      "sku": "Surface Laptop for Business (next-generation Intel Core Ultra Series 3, vPro, 32 GB)", "vendor": "Intel", "accelerator": "NPU + iGPU",
+      "tops": 40, "mem_bandwidth_gbps": 120, "memory_gb": 32, "device_price": 2099,
+      "local_model_ceiling": "M", "placement": "on_device", "status": "real", "winml_ep": "OpenVINOExecutionProvider"
+    },
+    "nvidia": {
+      "label": "Surface Laptop \u00b7 NVIDIA concept", "device": "Surface Laptop NVIDIA concept", "silicon": "NVIDIA",
+      "sku": "Surface laptop-class NVIDIA RTX GPU concept \u2014 pending Microsoft product/pricing documentation", "vendor": "NVIDIA", "accelerator": "RTX GPU",
+      "tops": 200, "mem_bandwidth_gbps": 480, "memory_gb": 64, "device_price": null, "price_status": "pending",
+      "local_model_ceiling": "XL", "placement": "on_prem_desktop", "status": "concept", "winml_ep": "TensorrtExecutionProvider + CUDAExecutionProvider"
+    }
+  },
+  "departmental_edge": {
+    "label": "Surface RTX Spark Dev Box \u00b7 NVIDIA", "device": "Surface RTX Spark Dev Box", "silicon": "NVIDIA",
+    "sku": "Surface RTX Spark Dev Box \u2014 pre-release, pending FCC authorization and pricing",
+    "vendor": "NVIDIA", "accelerator": "NVIDIA RTX GPU",
+    "device_price": null, "price_status": "pending", "tops": 1000, "mem_bandwidth_gbps": 273, "memory_gb": 128,
+    "local_model_ceiling": "XXL", "placement": "on_prem_departmental", "status": "pre_release_surface", "winml_ep": "TensorrtExecutionProvider + CUDAExecutionProvider",
+    "note": "Surface RTX Spark Dev Box: Microsoft describes a pre-release Surface developer box for frontier developers with a 100W thermal envelope, aluminum chassis/cooling system, VS Code + WSL + PowerShell 7 pre-installed, Intelligent Terminal, Coreutils for Windows, Windows 11 Secured-core PC posture, and FCC authorization pending. TOPS, memory bandwidth, and memory values here are SCOPE planning assumptions only until final Microsoft specs are published. NVIDIA stays unpriced; not included in per-seat capex."
+  }
+}

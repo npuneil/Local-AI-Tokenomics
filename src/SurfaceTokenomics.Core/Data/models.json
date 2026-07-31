@@ -1,0 +1,79 @@
+{
+  "stamp": "T-shirt size model taxonomy, stamped 2026-07-08. The placement spine shared by the calculator and the deck. Updated: NVIDIA local tiers use a concept RTX laptop tier for XL and the pre-release Surface RTX Spark Dev Box for XXL.",
+  "note": "Each size maps a model class to where it runs and which workload tier it serves. Routine work (XS/S) runs on-device on the NPU at zero variable cost; heavier work moves onto NVIDIA silicon locally over time \u2014 M/L on the desk, XL on a concept RTX laptop tier, XXL on Surface RTX Spark Dev Box departmental edge. Only work that genuinely needs cloud freshness/scale routes to the cloud (decided per workload by its placement leaf, not by size).",
+  "sizes": {
+    "XS": {
+      "label": "XS \u00b7 On-device SLM",
+      "model_class": "Small language model ~3.8B (Phi-4-mini class)",
+      "params_b": 3.8,
+      "quant": "INT4",
+      "weight_gb": 2.2,
+      "min_memory_gb": 8,
+      "runs_on": ["snapdragon_x2", "pro_intel", "laptop_snapdragon", "panther_lake", "nvidia", "departmental_edge"],
+      "placement": "on_device",
+      "workload_tier": "routine",
+      "example": "Daily report drafting, summaries, translation, allergy/menu checks"
+    },
+    "S": {
+      "label": "S \u00b7 On-device 7-8B",
+      "model_class": "7-8B (Phi-4 / Mistral-7B / Llama-8B class)",
+      "params_b": 8,
+      "quant": "INT4",
+      "weight_gb": 4.6,
+      "min_memory_gb": 12,
+      "runs_on": ["snapdragon_x2", "pro_intel", "laptop_snapdragon", "panther_lake", "nvidia", "departmental_edge"],
+      "placement": "on_device",
+      "workload_tier": "routine",
+      "example": "Richer drafting, multi-doc Q&A, structured extraction"
+    },
+    "M": {
+      "label": "M \u00b7 14-20B",
+      "model_class": "14-20B (Phi-4 / Mistral-Small class)",
+      "params_b": 18,
+      "quant": "INT4",
+      "weight_gb": 10.5,
+      "min_memory_gb": 24,
+      "runs_on": ["laptop_snapdragon", "panther_lake", "nvidia", "departmental_edge"],
+      "runs_on_note": "M (14-20B) FITS and runs at an agentic pace (~8-9 tok/s) on a 32 GB+ Intel/Snapdragon Surface Laptop, and fast on NVIDIA. A 16 GB Surface Pro tops out at S; beef RAM to 32 GB+ to reach M.",
+      "placement": "on_prem_desktop",
+      "workload_tier": "complex",
+      "example": "Compliance pre-review, analysis, agentic coding on a 32 GB+ Surface Laptop or a desk-side dev box"
+    },
+    "L": {
+      "label": "L \u00b7 32-50B",
+      "model_class": "32-50B (Llama-3-70B-quant / Mistral-Large class)",
+      "params_b": 40,
+      "quant": "INT4",
+      "weight_gb": 22,
+      "min_memory_gb": 32,
+      "runs_on": ["nvidia", "departmental_edge"],
+      "placement": "on_prem_desktop",
+      "workload_tier": "complex",
+      "example": "Deep reasoning, larger-context agentic workflows on NVIDIA silicon"
+    },
+    "XL": {
+      "label": "XL \u00b7 RTX laptop concept 70B-class",
+      "model_class": "70B-class local frontier / large open-weight model",
+      "params_b": 70,
+      "quant": "INT4",
+      "weight_gb": 35,
+      "min_memory_gb": 48,
+      "runs_on": ["nvidia", "departmental_edge"],
+      "placement": "on_prem_desktop",
+      "workload_tier": "complex",
+      "example": "Frontier-class reasoning run locally on a Surface laptop-class RTX concept device"
+    },
+    "XXL": {
+      "label": "XXL \u00b7 Surface RTX Spark Dev Box 120B-class",
+      "model_class": "120B-class local tier modeled as a SCOPE planning assumption for the pre-release Surface RTX Spark Dev Box",
+      "params_b": 120,
+      "quant": "INT4",
+      "weight_gb": 60,
+      "min_memory_gb": 96,
+      "runs_on": ["departmental_edge"],
+      "placement": "on_prem_departmental",
+      "workload_tier": "complex",
+      "example": "The largest local models in this planner \u2014 120B-class inference on Surface RTX Spark Dev Box departmental edge"
+    }
+  }
+}

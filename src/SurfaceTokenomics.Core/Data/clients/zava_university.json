@@ -1,0 +1,58 @@
+{
+  "client": "zava_university",
+  "display_name": "Zava University",
+  "industry": "higher_education",
+  "subtitle": "Local AI on Surface \u2014 the financial case",
+  "logo": {
+    "text": "ZU",
+    "bg": "#25286B",
+    "fg": "#FFFFFF"
+  },
+  "subscription": {
+    "label": "Microsoft 365 A5 + Copilot",
+    "per_seat_per_year": 600,
+    "enabled": true,
+    "note": "Representative Microsoft 365 A5 + Copilot all-in for faculty & staff (directional \u2014 education SKUs are discounted and vary by agreement). Stamped; verify against current Microsoft education pricing before customer use. This monthly/annual per-seat Subscription is the cloud baseline Surface Local AI complements \u2014 not replaces."
+  },
+  "tagline": "Pricing agentic AI across teaching, research, and administration \u2014 with a departmental Surface Dev Box for the heavy models, and student and sponsored-research data that never leaves the campus.",
+  "profile": "A large public research university (R1). Faculty, researchers, and graduate assistants generate and analyze sensitive research and student data; administrative and student-services staff run high-volume routine AI. Device model: Student Services & IT helpdesk on Surface Pro \u00b7 Snapdragon X2 for all-day battery and LTE; administrative & academic staff on Surface Laptop \u00b7 Snapdragon X2 (32 GB) for a local S\u2013M model at the best value; Institutional Research analysts, faculty researchers and research software engineers on Surface Laptop \u00b7 Intel (32 GB) so a 14\u201320B model runs on-device; a central Research Computing / AI Innovation Hub runs Surface RTX Spark Dev Boxes for 70B-class open-weights. FERPA, GLBA, HIPAA and sponsored-research data controls make local-first non-negotiable.",
+  "brand": {
+    "primary": "#25286B",
+    "primary_soft": "#DDE0F2",
+    "secondary": "#3A3F8F",
+    "dark": "#141640",
+    "accent": "#1E7A46",
+    "warning": "#B5851F",
+    "bg": "#F5F6FA",
+    "ink": "#1E2140"
+  },
+  "scenario": {
+    "business_days": 250,
+    "price_decline_yoy": 0.25,
+    "task_growth_yoy": 1.0,
+    "edge_tier": "departmental",
+    "local_complex_absorption": [
+      0.0,
+      0.35,
+      0.6
+    ]
+  },
+  "fleet": [
+    {"persona": "frontline",        "label": "Student Services & IT Helpdesk",          "count": 5500, "silicon": "snapdragon_x2",     "local_size": "XS"},
+    {"persona": "mobile_worker",    "label": "Campus Safety, Facilities & Field",       "count": 3500, "silicon": "snapdragon_x2",     "local_size": "S"},
+    {"persona": "knowledge_worker", "label": "Administrative & Academic Staff",         "count": 8500, "silicon": "laptop_snapdragon", "local_size": "S"},
+    {"persona": "analyst",          "label": "Institutional Research & Sponsored Programs", "count": 3000, "silicon": "panther_lake", "local_size": "M"},
+    {"persona": "engineer",         "label": "Faculty Researchers & Research SW Eng",   "count": 4500, "silicon": "panther_lake",      "local_size": "M", "tasks_per_day": 12, "routine_share": 0.5},
+    {"persona": "engineer",         "label": "Research Computing / AI Innovation Hub",  "count": 500,  "silicon": "nvidia",            "local_size": "M", "tasks_per_day": 18, "routine_share": 0.45},
+    {"persona": "executive",        "label": "Deans, Provost & Cabinet",                "count": 1500, "silicon": "panther_lake",      "local_size": "S"}
+  ],
+  "governance_context": {
+    "regulations": [
+      "FERPA",
+      "GLBA (Safeguards Rule)",
+      "HIPAA",
+      "NIST 800-171 / CUI"
+    ],
+    "data_sensitivity": "Student education records (FERPA), financial-aid and payment data (GLBA), health-center records (HIPAA) and controlled sponsored-research data (CUI / export-controlled) stay on university-managed Surface devices and on-campus research computing \u2014 never a third-party cloud."
+  }
+}

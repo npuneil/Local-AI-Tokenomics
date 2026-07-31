@@ -1,0 +1,111 @@
+{
+  "stamp": "Persona library, stamped 2026-06-21. Reusable workload archetypes; a client fleet is composed from these.",
+  "note": "tasks_per_day = agentic task loops triggered per seat per day in Year One. routine_share = fraction of that persona's task volume that is routine (XS/S local). default_silicon + default_local_size are starting recommendations a client config can override per row.",
+  "size_guidance": {
+    "note": "Directional persona -> local model size guidance from Copilot Cowork field guidance. NOT a hardware spec; the SCOPE physics decide what actually runs on a given device.",
+    "rows": [
+      {"persona": "Knowledge worker", "params": "1-4B", "examples": "Aion, Phi Silica", "size": "XS", "comfortable_ram_gb": 16},
+      {"persona": "Analyst / advisor", "params": "7-14B", "examples": "", "size": "S", "comfortable_ram_gb": 32},
+      {"persona": "Developer / solution architect", "params": "14-32B", "examples": "", "size": "M", "comfortable_ram_gb": 32},
+      {"persona": "Model maker / AI engineer", "params": "70B+", "examples": "RTX laptop concept", "size": "XL", "comfortable_ram_gb": 64}
+    ]
+  },
+  "library": {
+    "frontline": {
+      "label": "Frontline / Operations",
+      "tasks_per_day": 6,
+      "routine_share": 0.92,
+      "default_silicon": "snapdragon_x2",
+      "default_local_size": "XS",
+      "software_stack": [
+        "copilot_chat",
+        "outlook_triage",
+        "voice_dictation",
+        "translation"
+      ]
+    },
+    "clinical": {
+      "label": "Clinical (Nurses & Physicians)",
+      "tasks_per_day": 8,
+      "routine_share": 0.9,
+      "default_silicon": "snapdragon_x2",
+      "default_local_size": "XS",
+      "software_stack": [
+        "voice_dictation",
+        "copilot_chat",
+        "outlook_triage",
+        "translation",
+        "rag_knowledge"
+      ]
+    },
+    "mobile_worker": {
+      "label": "Mobile Worker",
+      "tasks_per_day": 7,
+      "routine_share": 0.88,
+      "default_silicon": "snapdragon_x2",
+      "default_local_size": "S",
+      "software_stack": [
+        "copilot_chat",
+        "outlook_triage",
+        "voice_dictation",
+        "translation",
+        "teams_recap"
+      ]
+    },
+    "knowledge_worker": {
+      "label": "Knowledge Worker",
+      "tasks_per_day": 10,
+      "routine_share": 0.8,
+      "default_silicon": "panther_lake",
+      "default_local_size": "S",
+      "software_stack": [
+        "copilot_chat",
+        "copilot_m365",
+        "outlook_triage",
+        "teams_recap",
+        "rag_knowledge"
+      ]
+    },
+    "analyst": {
+      "label": "Analyst / Specialist",
+      "tasks_per_day": 14,
+      "routine_share": 0.62,
+      "default_silicon": "panther_lake",
+      "default_local_size": "M",
+      "software_stack": [
+        "copilot_m365",
+        "rag_knowledge",
+        "excel_analyst",
+        "vision_inspection",
+        "teams_recap"
+      ]
+    },
+    "engineer": {
+      "label": "Engineer / Developer",
+      "tasks_per_day": 22,
+      "routine_share": 0.45,
+      "default_silicon": "nvidia",
+      "default_local_size": "M",
+      "software_stack": [
+        "copilot_m365",
+        "coding_agent",
+        "code_review_repo",
+        "rag_knowledge",
+        "security_copilot"
+      ]
+    },
+    "executive": {
+      "label": "Executive / Leadership",
+      "tasks_per_day": 8,
+      "routine_share": 0.7,
+      "default_silicon": "panther_lake",
+      "default_local_size": "S",
+      "software_stack": [
+        "copilot_chat",
+        "copilot_m365",
+        "teams_recap",
+        "outlook_triage"
+      ]
+    }
+  }
+}

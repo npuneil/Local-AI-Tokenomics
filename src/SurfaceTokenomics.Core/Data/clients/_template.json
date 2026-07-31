@@ -1,0 +1,33 @@
+{
+  "client": "_template",
+  "display_name": "New Client",
+  "subtitle": "Local AI on Surface \u2014 the financial case",
+  "tagline": "Replace this with the client's one-line value statement.",
+  "brand": {
+    "primary": "#176a4e",
+    "primary_soft": "#d8efe6",
+    "secondary": "#0072CE",
+    "dark": "#11202f",
+    "accent": "#5BB85C",
+    "warning": "#b97c14",
+    "bg": "#f7f4ef",
+    "ink": "#11202f"
+  },
+  "scenario": {
+    "business_days": 250,
+    "price_decline_yoy": 0.25,
+    "task_growth_yoy": 1.00,
+    "local_complex_absorption": [0.0, 0.40, 0.65]
+  },
+  "fleet": [
+    {"persona": "frontline",        "label": "Frontline / Operations",  "count": 5000, "silicon": "snapdragon_x2", "local_size": "XS"},
+    {"persona": "knowledge_worker", "label": "Knowledge Worker",        "count": 2000, "silicon": "panther_lake",  "local_size": "S"},
+    {"persona": "analyst",          "label": "Analyst / Specialist",    "count": 600,  "silicon": "panther_lake",  "local_size": "M"},
+    {"persona": "engineer",         "label": "Engineer / Developer",    "count": 300,  "silicon": "nvidia",        "local_size": "M"},
+    {"persona": "executive",        "label": "Executive / Leadership",  "count": 100,  "silicon": "panther_lake",  "local_size": "S"}
+  ],
+  "governance_context": {
+    "regulations": ["GDPR"],
+    "data_sensitivity": "Company content stays inside the building."
+  }
+}

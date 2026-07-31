@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Platforms>x64;ARM64</Platforms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>SurfaceTokenomics.Core</RootNamespace>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.104.2" />
+  </ItemGroup>
+
+  <!-- The JSON data spine travels inside the assembly as embedded resources, so
+       the engine is self-contained for both the test harness and the WinUI app.
+       Single source of truth: silicon / models / personas / rate cards / clients. -->
+  <ItemGroup>
+    <EmbeddedResource Include="Data\**\*.json">
+      <LogicalName>SurfaceTokenomics.Core.Data.%(RecursiveDir)%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
